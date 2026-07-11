@@ -1,0 +1,89 @@
++918957707373
+shadabibrahim@gmail.com
+Purani, Basti, India, IN, 272002
+
+Mohd Shadab
+Software Engineer
+
+GitHub
+LinkedIn
+Portfolio
+
+PROFESSIONAL SUMMARY
+Eager Software Engineer, skilled in JavaScript and React.js, completed advanced training with AccioJob, aiming to apply expertise in
+crafting responsive and user-friendly web applications within an innovative development team.
+
+EDUCATION
+B.Tech Computer Science And Engineering
+Integral University Lucknow
+
+Jul '18 - Jul '22
+Lucknow
+
+CGPI: 8.27
+
+Jun '17
+
+Intermediate
+Saraswati Vidya Mandir Sr.Sec School
+
+Basti UP India
+
+CBSE PCME
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript (Advance) ES6+, HTML5, CSS3, Familiar with C, C++, and Java.
+Libraries/Frameworks: React.js, Redux, Bootstrap.
+Tools: npm, Webpack, Babel, Git (Version Control).
+IT Constructors: Data Structure & Algorithms, Object-Oriented Programming, DBMS.
+Soft Skills: Communication Skills, Problem-Solving, Teamwork, and Time Management.
+
+PROJECTS
+Personal Finance Tracker App
+•
+•
+
+Technology Used: Frontend: React.js, Ant Design, Backend: Firebase (Authentication), Database: Firestore
+Developed a personal finance tracker app with Firebase authentication, supporting email/password and Google sign-ins.
+
+•
+•
+
+Enabled users to monitor income, expenses, and balance, with data visualization through line and pie charts.
+Implemented features such as transaction search, sorting by date/amount, pagination, and notifications.
+
+•
+•
+
+Integrated CSV import/export functionality using PapaParse for seamless data handling.
+Enhanced user experience with real-time alerts and notifications using React-Toastify.
+
+•
+
+Github Link | DEPLOYED LINK | For more projects, visit shadabworks.netlify.app
+
+TRAINING
+MERN Full Stack Development
+Acciojob
+
+Sep '22 - Dec '24
+Remote
+
+• Acquired in-depth knowledge of the MERN stack and developed responsive, visually captivating user interfaces using React.js, with
+proficiency in tools like Bootstrap, Tailwind, and Webpack.
+• Achieved a 180+ day coding streak, earning recognition for dedication and achievements in front-end development.
+
+INTERNSHIPS
+Intern
+Analyze Infotech
+Completed Project during Internship "E-Classroom" on ASP.NET with SQL Server.
+
+CERTIFICATION
+• Accenture Nordics Developer Virtual Experience Program | Forage | Show Credential.
+• The Complete 2022 Web Development Bootcamp |Udemy | Show Credential.
+• JavaScript Algorithms and Data Structures |FreeCodeCamp | Show Credential.
+
+Sep '23 - Feb '24
+Lucknow
+
+

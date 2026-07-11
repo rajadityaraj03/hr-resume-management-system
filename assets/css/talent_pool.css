@@ -1,0 +1,125 @@
+.talent-pool { background: #f3f2ef; height: 100vh; }
+
+.filters {
+  background: #fff;
+  padding: 5px;
+  border-right: 1px solid #ddd;
+}
+
+.list-panel {
+  padding: 10px;
+  overflow-y: auto;
+  /*height: calc(100vh - 50px);*/
+  height: 100vh;
+}
+
+.preview-panel {
+  background: #fff;
+  padding: 15px;
+  border-left: 1px solid #ddd;
+}
+
+.candidate-card {
+  background: #eef3f8;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  display: flow-root;
+}
+
+.candidate-card:hover {
+  background: #fff;
+}
+
+.status {
+  float: right;
+  font-size: 12px;
+}
+
+.skills span {
+  background: #eef3f8;
+  padding: 4px 6px;
+  border-radius: 4px;
+  margin-right: 5px;
+  font-size: 12px;
+}
+
+.action-row a {
+    text-decoration: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    width: 100px;
+    display: unset;
+    background: #fff;
+    border: 1px solid cornflowerblue;
+    color: cornflowerblue;
+    text-align: center;
+}
+
+/* Width */
+::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f3f5;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: cornflowerblue;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+.filter-group {
+    margin-bottom: 10px;
+}
+span.st-text {
+    font-weight: 600;
+}
+
+.mb-4 {
+    margin-bottom: .5rem !important;
+}
+
+.candidate-card i {
+    color: cornflowerblue;
+}
+.candidate-card .fa-phone-alt {
+    rotate: 100deg;
+}
+.edu-text {
+    margin-bottom: 4px;
+}
+.edu-text p {
+    margin-bottom: 2px !important;
+}
+#candidateList {
+    /*height: calc(100vh - 80px);*/
+    /*overflow-y: auto;*/
+}
+
+#content-wrapper {
+    padding: 0px;
+}
+a:hover {
+    color: #0a58ca;
+    background: cornflowerblue !important;
+    color: #fff !important;
+}
+.text-muted {
+    text-align: center;
+    padding: 50px;
+}
+input.form-control.search.filter {
+    padding: 15px 10px;
+    margin: 12px 0px;
+}

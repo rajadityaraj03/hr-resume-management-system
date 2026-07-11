@@ -1,0 +1,184 @@
+Dev Information Technologies
+
+Aditya Raj
+The last 7+ years, I have worked for Nic, Cog Digital and Eye Bridge. I am an
+Experienced Full stack Web Developer adept in all stages of advanced web
+development, knowledgeable in user interface, programming, testing, and
+debugging processes. With this experience in the Industry, I have Equipped myself
+with promising and diverse skill- set which includes PHP, JavaScript, jQuery, Ajax,
+MySQL, MVC, Bootstrap, WordPress, CodeIgniter, Linux. I can effectively selfmanage during independent projects, as well as collaborate in a scrum team.
+As a Full stack developer and System Administrator, I have always focused on
+problem solving andautomating processes by adapting new technologies.
+
+Aditya Raj
+
+Skills, Expertise, Languages
+
+Team Lead @ NIC
+Experienced Web Developer and
+system admin adept in all stages of
+advanced web development. Bringing
+forth expertisein design, develop,
+installation, and maintenance of web
+systems.
+Cohesive team player with strong
+problem solving and mentoring
+skills. A dependable technical
+developer, Always ready to take up
+new challenges and adopting new
+technical skills. Helping
+organizationto meet their business
+goal by providing IT solutions.
+
+Education Details :
+
+Web Programming
+
+Backend Programming
+
+CMS/ Tools
+
+HTML
+CSS
+JavaScript
+jQuery
+Bootstrap
+
+PHP
+MVC
+CodeIgniter
+Ajax
+MySQL
+
+WordPress
+Sublime
+Photoshop
+WinSCP
+Linux
+
+Designing
+Photoshop
+Illustrator
+Canva
+Paint
+
+Work Experience
+Current Organization
+Dev Information Technologies Ltd. Dec 2021 - Present
+Responsibilities:
+
+MTECH:- MAKAUT University, Kolkata,
+2017
+BTECH:- BPUT University,
+Bhubaneswar, 2014
+
+•
+•
+•
+•
+
+Develop and maintain the NIC website and its subsequent portals.
+Debugging and Server maintenance of the application and database.
+Develop and deploy newly build features in each sprint.
+System Administrator and team lead for managing 8 to 10 members.
+
+12th:- BSEB University, Patna, 2010
+
+Previous Organization
+
+10th:- CBSE University, Patna, 2008
+
+Cog Digital Aug 2018 – July
+2021 Responsibilities:
+
+Contact Details :
++91-7903130778
+rajadityaraj03@gmail.com
+eradityaraj.com
+
+• Design and develop the projects from end to end.
+• Debugging and maintaining the projects and applications.
+• Develop and deploy newly build features in each sprint.
+• Analyze business and customer requirements from
+stakeholders and project managers.
+
+Before Previous Organization
+Eye Bridge Feb 2018 – Aug 2018
+Responsibilities:
+
+•
+•
+•
+•
+
+Design and develop the projects from end to end.
+Debugging and maintaining the projects and applications.
+Develop and deploy newly build features in each sprint.
+Analyze business and customer requirements from stakeholders and project managers.
+Help team members to understand the project domain and in decision making.
+
+•
+
+Projects Handled
+HPLteam members t o understand
+• NIET
+• • Help
+theCollege
+project dom ain and• alsoTruepresents
+in decision making .
+z
+
+•
+•
+•
+
+DLF
+Apollo Hospitals
+Courier Cart
+
+•
+•
+•
+
+DIS School
+Central Park
+360 Venue
+
+•
+•
+•
+
+Stonelam
+MRGWorld
+Signature Global
+
+•
+•
+•
+•
+
+NIC
+Digital Journey
+Mediakosh
+Alumni Connect
+
+Roles & Responsibilities
+Roles & responsibility as a Full Stack Web Developer, System Admin and Team Lead:
+1. Design and develop responsive UI using HTML, CSS, JavaScript, jQuery, Bootstrap, etc.
+2. Integrate dynamic content using AJAX and REST APIs.
+3. Develop and maintain server-side logic using PHP and MySQL.
+4. Collaborate with team members to design and implement new features.
+5. Debug and optimize code for maximum performance.
+6. Conduct code reviews and ensures adherence to coding standards.
+7. Write and maintain unit tests to ensure application quality.
+8. Assist in the documentation of application design and implementation.
+9. Troubleshoot and resolve application defects.
+10. Contribute to continuous improvement of development processes.
+11. Customize and extend functionality in CMS platforms (like WordPress) or PHP frameworks
+(Laravel/CodeIgniter).
+12. Develop custom plugins/modules in CMS platforms (like WordPress).
+13. Manage codebase using Git or version control systems.
+14. Deploy applications to production and staging environments.
+15. Monitor server performance and error logs.
+
+
